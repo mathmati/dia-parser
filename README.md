@@ -4,7 +4,7 @@ A standalone, stdlib-only parser for D-Flow FM `.dia` diagnostic logs.
 
 Every D-Flow FM run writes a `.dia` file, and everyone greps it ad-hoc: did
 the run finish, what was the first error, which solver version produced it.
-This module parses that into a small frozen dataclass instead — ~140 lines,
+This module parses that into a small frozen dataclass instead ~140 lines,
 zero dependencies, Python ≥ 3.10.
 
 ## What you get
@@ -45,7 +45,7 @@ that proposal.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT see [LICENSE](LICENSE).
 
 ---
 
